@@ -33,6 +33,3 @@ A simple cookie clicker game built with Java Swing as a learning project.
 ```
 
 
-Check it out: github.com/GeorgeBlue2/cookie-clicker-game
-
-#Java #Programming #GameDev #LearningToCode
